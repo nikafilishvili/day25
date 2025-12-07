@@ -1,0 +1,35 @@
+
+  .profile-card {
+    width: 320px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px black;
+    font-family: Arial, sans-serif;
+    margin: 40px auto;
+    text-align: center;
+  }
+
+  .profile-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    object-fit: cover;
+    border: 3px solid blue;
+  }
+
+  .profile-card h2 {
+    margin: 5px 0;
+  }
+
+  .profile-card p {
+    margin: 4px 0;
+    color: #555;
+  }
+
+  .profile-card .email {
+    margin-top: 12px;
+    font-weight: bold;
+    color: blue;
+  }
